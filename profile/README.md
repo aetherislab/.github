@@ -16,7 +16,7 @@
 | | |
 |---|---|
 | **Armin** | [@armin-builds](https://github.com/armin-builds) |
-| **Mohammad** | _joining soon_ |
+| **Mohammad** | [@moh-builds](https://github.com/moh-builds) |
 
 ### 📬 Contact
 Telegram channel · Email: AETHERISMaas@protonmail.com
